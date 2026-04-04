@@ -1,0 +1,452 @@
+{
+  // =========================
+  // PRIVACY / TELEMETRY
+  // =========================
+  "telemetry.telemetryLevel": "off", // Disable all telemetry
+  "telemetry.feedback.enabled": false, // Do not send feedback
+  "workbench.enableExperiments": false, // Disable experimental features
+  "extensions.autoCheckUpdates": false, // Do not check for updates
+  "extensions.autoUpdate": false, // Do not auto-update extensions
+  "extensions.ignoreRecommendations": true, // Disable recommendations
+
+  // Copilot / AI (if installed)
+  "github.copilot.enable": {
+    "*": false
+  },
+  "github.copilot.chat.enable": false,
+
+  // =========================
+  // WINDOW / UI GENERAL
+  // =========================
+  "window.menuBarVisibility": "compact", // Compact hidden menu
+  "window.commandCenter": false, // Remove command center UI
+  "workbench.startupEditor": "none", // No startup screen
+  "workbench.tips.enabled": false, // Disable tips
+
+  // =========================
+  // APPEARANCE / THEME
+  // =========================
+  "workbench.iconTheme": "symbols",
+
+  // Fine colors (AMOLED style)
+  "workbench.colorCustomizations": {
+    // =========================
+    // pure black
+    // =========================
+    "editor.background": "#000000",
+    "sideBar.background": "#000000",
+    "activityBar.background": "#000000",
+    "panel.background": "#000000",
+    "statusBar.background": "#000000",
+    "titleBar.activeBackground": "#000000",
+    "titleBar.inactiveBackground": "#000000",
+
+    // =========================
+    // CONTAINERS
+    // =========================
+    "editorGroupHeader.tabsBackground": "#000000",
+    "tab.inactiveBackground": "#000000",
+    "tab.activeBackground": "#000000",
+    "tab.border": "#000000",
+
+    // =========================
+    // TEXT
+    // =========================
+    "foreground": "#e5e5e5",
+    "editor.foreground": "#e5e5e5",
+    "descriptionForeground": "#888888",
+
+    // =========================
+    // SELECTION
+    // =========================
+    "list.activeSelectionBackground": "#111111",
+    "list.inactiveSelectionBackground": "#111111",
+    "list.hoverBackground": "#0a0a0a",
+    "editor.selectionBackground": "#264f78",
+    "editor.inactiveSelectionBackground": "#111111",
+    "editorCursor.foreground": "#d3d3d3",
+    "editorLineNumber.foreground": "#6e7681",
+
+    // =========================
+    // CURRENT LINE
+    // =========================
+    "editor.lineHighlightBackground": "#0a0a0a",
+
+    // =========================
+    // BORDERS
+    // =========================
+    "panel.border": "#0a0a0a",
+    "sideBar.border": "#0a0a0a",
+    "editorGroup.border": "#0a0a0a",
+
+    // =========================
+    // AUTOCOMPLETE
+    // =========================
+    "editorSuggestWidget.background": "#000000",
+    "editorSuggestWidget.selectedBackground": "#111111",
+    "editorSuggestWidget.border": "#1a1a1a",
+
+    // =========================
+    // TERMINAL COLORS
+    // =========================
+    "terminal.background": "#000000",
+    "terminal.foreground": "#e5e5e5",
+    "terminalCursor.foreground": "#ffffff",
+
+    // =========================
+    // INPUTS
+    // =========================
+    "input.background": "#0a0a0a",
+    "input.border": "#1a1a1a",
+    "input.foreground": "#e5e5e5",
+
+    // =========================
+    // SCROLLBARS
+    // =========================
+    "scrollbarSlider.background": "#22222266",
+    "scrollbarSlider.hoverBackground": "#44444488",
+    "scrollbarSlider.activeBackground": "#666666aa"
+  },
+
+  // =========================
+  // VISUAL CLEANUP
+  // =========================
+  "workbench.statusBar.visible": false, // Hide status bar
+  "breadcrumbs.enabled": false, // Hide breadcrumbs
+  "editor.minimap.enabled": false, // Disable minimap
+  "editor.guides.indentation": false, // Disable indent guides
+  "editor.renderLineHighlight": "line", // Line highlight mode
+  "editor.overviewRulerBorder": false, // Remove overview border
+  "workbench.tree.renderIndentGuides": "none", // No indent guides in explorer
+  "explorer.compactFolders": false, // Full folder view
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+
+  // =========================
+  // FUNCTIONALITY
+  // =========================
+  "editor.matchBrackets": "always", // Always highlight brackets
+  "editor.hover.enabled": "on", // Enable hover info
+  "editor.showFoldingControls": "mouseover", // Show on hover
+
+  // =========================
+  // EDITOR / FORMATTING
+  // =========================
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "files.insertFinalNewline": true,
+  "files.autoSave": "afterDelay",
+
+  // =========================
+  // TYPOGRAPHY
+  // =========================
+  "editor.fontFamily": "JetBrains Mono",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.8,
+
+  // Cursor
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+
+  // =========================
+  // CODE STYLE
+  // =========================
+  "editor.semanticHighlighting.enabled": false,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      /* =========================
+       KEYWORDS
+      ========================= */
+      {
+        "scope": [
+          "keyword",
+          "keyword.control"
+        ],
+        "settings": {
+          "foreground": "#ff7b72",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": [
+          "storage",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#ff7b72"
+        }
+      },
+
+      /* =========================
+       OPERATORS
+      ========================= */
+      {
+        "scope": [
+          "keyword.operator"
+        ],
+        "settings": {
+          "foreground": "#f47067"
+        }
+      },
+
+      /* =========================
+       STRINGS
+      ========================= */
+      {
+        "scope": [
+          "string",
+          "string.quoted",
+          "string.template",
+          "string.interpolated"
+        ],
+        "settings": {
+          "foreground": "#a5d6ff"
+        }
+      },
+
+      /* =========================
+       COMMENTS
+      ========================= */
+      {
+        "scope": [
+          "comment",
+          "punctuation.definition.comment"
+        ],
+        "settings": {
+          "foreground": "#6e7681",
+          "fontStyle": "italic"
+        }
+      },
+
+      /* =========================
+       NUMBERS / CONSTANTS
+      ========================= */
+      {
+        "scope": [
+          "constant.numeric"
+        ],
+        "settings": {
+          "foreground": "#79c0ff"
+        }
+      },
+      {
+        "scope": [
+          "constant.language",
+          "constant.character.escape"
+        ],
+        "settings": {
+          "foreground": "#79c0ff",
+          "fontStyle": "italic"
+        }
+      },
+
+      /* =========================
+       FUNCTIONS
+      ========================= */
+      {
+        "scope": [
+          "entity.name.function"
+        ],
+        "settings": {
+          "foreground": "#d2a8ff"
+        }
+      },
+      {
+        "scope": [
+          "meta.function-call"
+        ],
+        "settings": {
+          "foreground": "#c9d1d9"
+        }
+      },
+      {
+        "scope": [
+          "support.function",
+          "support.function.builtin"
+        ],
+        "settings": {
+          "foreground": "#d2a8ff"
+        }
+      },
+
+      /* =========================
+       VARIABLES
+      ========================= */
+      {
+        "scope": [
+          "variable",
+          "meta.definition.variable"
+        ],
+        "settings": {
+          "foreground": "#c9d1d9"
+        }
+      },
+      {
+        "scope": [
+          "variable.parameter"
+        ],
+        "settings": {
+          "foreground": "#ffa657",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": [
+          "variable.language",
+          "variable.other.constant"
+        ],
+        "settings": {
+          "foreground": "#79c0ff",
+          "fontStyle": "italic"
+        }
+      },
+
+      /* =========================
+       TYPES / CLASSES
+      ========================= */
+      {
+        "scope": [
+          "entity.name.type",
+          "support.class",
+          "support.type"
+        ],
+        "settings": {
+          "foreground": "#7ee787"
+        }
+      },
+
+      /* =========================
+       IMPORTS / NAMESPACES
+      ========================= */
+      {
+        "scope": [
+          "entity.name.namespace",
+          "meta.import",
+          "meta.require"
+        ],
+        "settings": {
+          "foreground": "#c9d1d9"
+        }
+      },
+
+      /* =========================
+       HTML / XML
+      ========================= */
+      {
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#7ee787"
+        }
+      },
+      {
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#79c0ff"
+        }
+      },
+
+      /* =========================
+       CSS
+      ========================= */
+      {
+        "scope": [
+          "support.type.property-name"
+        ],
+        "settings": {
+          "foreground": "#79c0ff"
+        }
+      },
+      {
+        "scope": [
+          "support.function"
+        ],
+        "settings": {
+          "foreground": "#d2a8ff"
+        }
+      },
+      {
+        "scope": [
+          "entity.other.attribute-name.class",
+          "entity.other.attribute-name.id"
+        ],
+        "settings": {
+          "foreground": "#ffa657"
+        }
+      },
+      {
+        "scope": [
+          "entity.other.attribute-name.pseudo-class",
+          "entity.other.attribute-name.pseudo-element"
+        ],
+        "settings": {
+          "foreground": "#ff7b72",
+          "fontStyle": "italic"
+        }
+      },
+
+      /* =========================
+       REGEX / SPECIAL
+      ========================= */
+      {
+        "scope": [
+          "string.regexp"
+        ],
+        "settings": {
+          "foreground": "#7ee787"
+        }
+      },
+
+      /* =========================
+       JSON KEYS
+      ========================= */
+      {
+        "scope": [
+          "support.type.property-name.json"
+        ],
+        "settings": {
+          "foreground": "#79c0ff"
+        }
+      },
+
+      /* =========================
+       PUNCTUATION
+      ========================= */
+      {
+        "scope": [
+          "punctuation",
+          "meta.brace",
+          "meta.delimiter"
+        ],
+        "settings": {
+          "foreground": "#8b949e"
+        }
+      }
+    ]
+  },
+
+  // =========================
+  // TERMINAL
+  // =========================
+  "terminal.integrated.fontFamily": "JetBrains Mono",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.lineHeight": 1.5,
+  "terminal.integrated.tabs.enabled": false,
+
+  // =========================
+  // PERFORMANCE
+  // =========================
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.scrollbar.vertical": "hidden",
+  "workbench.activityBar.compact": true,
+  "workbench.browser.showInTitleBar": false,
+  "workbench.editor.showTabs": "none",
+  "workbench.editor.editorActionsLocation": "hidden",
+  "workbench.layoutControl.enabled": false,
+  "workbench.sideBar.location": "right"
+}
