@@ -13,12 +13,7 @@
   "github.copilot.enable": {
     "*": false
   },
-  "github.copilot.chat.enable": false,
-
-  // =========================
-  // WINDOW / UI GENERAL
-  // =========================
-  "window.menuBarVisibility": "compact", // Compact hidden menu
+  "github.copilot.chat.enable": false, // Compact hidden menu
   "window.commandCenter": false, // Remove command center UI
   "workbench.startupEditor": "none", // No startup screen
   "workbench.tips.enabled": false, // Disable tips
@@ -75,16 +70,17 @@
     // =========================
     // BORDERS
     // =========================
-    "panel.border": "#0a0a0a",
-    "sideBar.border": "#0a0a0a",
-    "editorGroup.border": "#0a0a0a",
+    "panel.border": "#2a2a2a",
+    "sideBar.border": "#2a2a2a",
+    "editorGroup.border": "#2a2a2a",
+    
 
     // =========================
     // AUTOCOMPLETE
     // =========================
     "editorSuggestWidget.background": "#000000",
     "editorSuggestWidget.selectedBackground": "#111111",
-    "editorSuggestWidget.border": "#1a1a1a",
+    "editorSuggestWidget.border": "#2a2a2a",
 
     // =========================
     // TERMINAL COLORS
@@ -97,7 +93,7 @@
     // INPUTS
     // =========================
     "input.background": "#0a0a0a",
-    "input.border": "#1a1a1a",
+    "input.border": "#2a2a2a",
     "input.foreground": "#e5e5e5",
 
     // =========================
@@ -445,8 +441,9 @@
   "editor.scrollbar.vertical": "hidden",
   "workbench.activityBar.compact": true,
   "workbench.browser.showInTitleBar": false,
-  "workbench.editor.showTabs": "none",
-  "workbench.editor.editorActionsLocation": "hidden",
+  "workbench.editor.showTabs": "multiple",
+  "workbench.editor.editorActionsLocation": "default",
   "workbench.layoutControl.enabled": false,
-  "workbench.sideBar.location": "right"
+  "workbench.sideBar.location": "right",
+  "window.menuBarVisibility": "compact"
 }
