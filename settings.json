@@ -1,6 +1,6 @@
 {
   // =========================
-  // PRIVACY / TELEMETRY
+  // 🔒 PRIVACY / TELEMETRY
   // =========================
   "telemetry.telemetryLevel": "off", // Disable all telemetry
   "telemetry.feedback.enabled": false, // Do not send feedback
@@ -9,7 +9,7 @@
   "extensions.autoUpdate": false, // Do not auto-update extensions
   "extensions.ignoreRecommendations": true, // Disable recommendations
 
-  // Copilot / AI (if installed)
+  // 🚫 Copilot / AI (if installed)
   "github.copilot.enable": {
     "*": false
   },
@@ -19,14 +19,14 @@
   "workbench.tips.enabled": false, // Disable tips
 
   // =========================
-  // APPEARANCE / THEME
+  // 🎨 APPEARANCE / THEME
   // =========================
   "workbench.iconTheme": "symbols",
 
-  // Fine colors (AMOLED style)
+  // 🎯 Fine colors (AMOLED style)
   "workbench.colorCustomizations": {
     // =========================
-    // pure black
+    // 🖤 AMOLED BASE (pure black)
     // =========================
     "editor.background": "#000000",
     "sideBar.background": "#000000",
@@ -37,7 +37,7 @@
     "titleBar.inactiveBackground": "#000000",
 
     // =========================
-    // CONTAINERS
+    // 🌑 CONTAINERS
     // =========================
     "editorGroupHeader.tabsBackground": "#000000",
     "tab.inactiveBackground": "#000000",
@@ -45,14 +45,14 @@
     "tab.border": "#000000",
 
     // =========================
-    // TEXT
+    // 🧾 TEXT
     // =========================
     "foreground": "#e5e5e5",
     "editor.foreground": "#e5e5e5",
     "descriptionForeground": "#888888",
 
     // =========================
-    // SELECTION
+    // 🎯 SELECTION
     // =========================
     "list.activeSelectionBackground": "#111111",
     "list.inactiveSelectionBackground": "#111111",
@@ -63,12 +63,12 @@
     "editorLineNumber.foreground": "#6e7681",
 
     // =========================
-    // CURRENT LINE
+    // 🧭 CURRENT LINE
     // =========================
     "editor.lineHighlightBackground": "#0a0a0a",
 
     // =========================
-    // BORDERS
+    // 🔲 BORDERS
     // =========================
     "panel.border": "#2a2a2a",
     "sideBar.border": "#2a2a2a",
@@ -76,28 +76,28 @@
     
 
     // =========================
-    // AUTOCOMPLETE
+    // 🧠 AUTOCOMPLETE
     // =========================
     "editorSuggestWidget.background": "#000000",
     "editorSuggestWidget.selectedBackground": "#111111",
     "editorSuggestWidget.border": "#2a2a2a",
 
     // =========================
-    // TERMINAL COLORS
+    // 💻 TERMINAL COLORS
     // =========================
     "terminal.background": "#000000",
     "terminal.foreground": "#e5e5e5",
     "terminalCursor.foreground": "#ffffff",
 
     // =========================
-    // INPUTS
+    // 🔍 INPUTS
     // =========================
     "input.background": "#0a0a0a",
     "input.border": "#2a2a2a",
     "input.foreground": "#e5e5e5",
 
     // =========================
-    // SCROLLBARS
+    // 📂 SCROLLBARS
     // =========================
     "scrollbarSlider.background": "#22222266",
     "scrollbarSlider.hoverBackground": "#44444488",
@@ -105,7 +105,7 @@
   },
 
   // =========================
-  // VISUAL CLEANUP
+  // 🧼 VISUAL CLEANUP
   // =========================
   "workbench.statusBar.visible": false, // Hide status bar
   "breadcrumbs.enabled": false, // Hide breadcrumbs
@@ -119,14 +119,14 @@
   "explorer.confirmDelete": false,
 
   // =========================
-  // FUNCTIONALITY
+  // 🧠 FUNCTIONALITY
   // =========================
   "editor.matchBrackets": "always", // Always highlight brackets
   "editor.hover.enabled": "on", // Enable hover info
   "editor.showFoldingControls": "mouseover", // Show on hover
 
   // =========================
-  // EDITOR / FORMATTING
+  // ✍️ EDITOR / FORMATTING
   // =========================
   "editor.tabSize": 2,
   "editor.detectIndentation": false,
@@ -134,19 +134,19 @@
   "files.autoSave": "afterDelay",
 
   // =========================
-  // TYPOGRAPHY
+  // 🔤 TYPOGRAPHY
   // =========================
   "editor.fontFamily": "JetBrains Mono",
   "editor.fontLigatures": true,
   "editor.fontSize": 14,
   "editor.lineHeight": 1.8,
 
-  // Cursor
+  // ✨ Cursor
   "editor.cursorBlinking": "expand",
   "editor.cursorSmoothCaretAnimation": "on",
 
   // =========================
-  // CODE STYLE
+  // 🎨 CODE STYLE
   // =========================
   "editor.semanticHighlighting.enabled": false,
   "editor.tokenColorCustomizations": {
@@ -427,7 +427,7 @@
   },
 
   // =========================
-  // TERMINAL
+  // 💻 TERMINAL
   // =========================
   "terminal.integrated.fontFamily": "JetBrains Mono",
   "terminal.integrated.fontSize": 14,
@@ -435,7 +435,7 @@
   "terminal.integrated.tabs.enabled": false,
 
   // =========================
-  // PERFORMANCE
+  // ⚡ PERFORMANCE
   // =========================
   "editor.scrollbar.horizontal": "hidden",
   "editor.scrollbar.vertical": "hidden",
@@ -445,5 +445,6 @@
   "workbench.editor.editorActionsLocation": "default",
   "workbench.layoutControl.enabled": false,
   "workbench.sideBar.location": "right",
-  "window.menuBarVisibility": "compact"
+  "window.menuBarVisibility": "compact",
+  "symbols.hidesExplorerArrows": false
 }
