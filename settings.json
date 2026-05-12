@@ -101,8 +101,35 @@
     // =========================
     "scrollbarSlider.background": "#22222266",
     "scrollbarSlider.hoverBackground": "#44444488",
-    "scrollbarSlider.activeBackground": "#666666aa"
+    "scrollbarSlider.activeBackground": "#666666aa",
+
+    // =========================
+    // 📓 NOTEBOOK (JUPYTER/IPYNB)
+    // =========================
+    "notebook.background": "#000000",
+    "notebook.cellBorderColor": "#1f1f1f",
+    "notebook.cellHoverBackground": "#050505",
+    "notebook.cellInsertionIndicator": "#444444",
+
+    "notebook.focusedCellBorder": "#2f2f2f",
+    "notebook.focusedEditorBorder": "#2f2f2f",
+
+    "notebook.inactiveFocusedCellBorder": "#1a1a1a",
+    "notebook.selectedCellBorder": "#3a3a3a",
+
+    "notebook.outputContainerBackgroundColor": "#050505",
+    "notebook.cellEditorBackground": "#000000",
+
+    "notebook.symbolHighlightBackground": "#111111",
   },
+
+  // jupyter visual cleanup
+  "notebook.cellToolbarLocation": {
+    "default": "right"
+  },
+
+  "notebook.compactView": false,
+  "notebook.insertToolbarLocation": "betweenCells",
 
   // =========================
   // 🧼 VISUAL CLEANUP
