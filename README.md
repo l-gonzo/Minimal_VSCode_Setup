@@ -1,5 +1,5 @@
 
-# Minimal VS Code Setup (🇺🇸)
+# Minimal VS Code Setup
 
 > Simple minimal configuration for VS Code
 
@@ -53,52 +53,3 @@ You can tweak:
 ---
 
 ---
-
-# Configuración Minimalista VS Code (🇲🇽)
-
-> Configuración simple para hacer VS Code minimalista
-
----
-
-## 🚀 Cómo usarlo
-
-1. Abre **VS Code**
-2. Ve a:
-`Archivo > Preferencias > Configuración`
-3. Haz clic en **Editar en settings.json**
-4. Reemplaza tu archivo `settings.json` con este
-
----
-
-## 🔤 Fuente necesaria
-
-Esta configuración usa **JetBrains Mono**.
-
-- Instálala antes de usar este archivo  
-- O cambia esta línea en la configuración: `"editor.fontFamily": "JetBrains Mono"`
-
-
----
-
-## 🖼️ Vista previa
-
-<img width="1920" height="1168" alt="image" src="https://github.com/user-attachments/assets/a317a2f4-9cc6-4f9a-a838-609c3dc1eca5" />
-
-
----
-
-## ⚙️ Notas
-
-- Enfocado en una **interfaz minimalista**
-- Desactiva telemetría, recomendaciones y Copilot
-- Usa colores **negro puro (modificable)**
-
----
-
-## 🧩 Personalización
-
-Puedes modificar:
-
-- Tamaño de fuente → `"editor.fontSize"`
-- Altura de línea → `"editor.lineHeight"`
-- Colores → `"workbench.colorCustomizations"`
