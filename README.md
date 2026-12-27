@@ -6,7 +6,7 @@
 ---
 
 
-## 🚀 How to Use
+##  How to Use
 
 1. Open **VS Code**
 2. Go to:
@@ -16,7 +16,7 @@
 
 ---
 
-## 🔤 Font Requirement
+##  Font Requirement
 
 This setup uses **JetBrains Mono**.
 
@@ -26,7 +26,7 @@ This setup uses **JetBrains Mono**.
 
 ---
 
-## 🖼️ Preview
+##  Preview
 
 
 <img width="1920" height="1168" alt="image" src="https://github.com/user-attachments/assets/a40b5e8c-d373-4f3b-972c-2c18149f8698" />
@@ -34,7 +34,7 @@ This setup uses **JetBrains Mono**.
 
 ---
 
-## ⚙️ Notes
+##  Notes
 
 - Focused on a **minimal UI**
 - Disables telemetry, recommendations, and Copilot
@@ -42,7 +42,7 @@ This setup uses **JetBrains Mono**.
 
 ---
 
-## 🧩 Customization
+##  Customization
 
 You can tweak:
 
